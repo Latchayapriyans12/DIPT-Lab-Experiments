@@ -20,6 +20,7 @@ Install the required libraries using the following command:
 pip install opencv-python numpy matplotlib
 ```
 
+---
 
 # PROGRAM 1: IMAGE SEGMENTATION USING THRESHOLDING TECHNIQUES
 
@@ -98,7 +99,9 @@ plt.show()
 
 ## OUTPUT
 
+![Thresholding Output](./thresholding-output.png)
 
+---
 
 # PROGRAM 2: COLOR IMAGE SEGMENTATION USING K-MEANS CLUSTERING
 
@@ -216,12 +219,24 @@ plt.show()
 
 ## OUTPUT
 
+### K-Means Color Segmentation
 
+![K-Means Segmentation Output](./kmeans-output.png)
 
+### Original Image
 
+![Original Image](./original-image.png)
+
+---
 
 # RESULT
 
 Thus, image segmentation was successfully performed using Global Thresholding, Adaptive Gaussian Thresholding, Otsu's Thresholding and K-Means Clustering. Different segmentation results were obtained using multiple thresholding techniques and color palettes.
 
+---
 
+## REFERENCES
+
+1. OpenCV Documentation – https://docs.opencv.org/
+2. NumPy Documentation – https://numpy.org/doc/
+3. Matplotlib Documentation – https://matplotlib.org/
